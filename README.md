@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi there
 
+You can reach me through [LinkedIn](https://www.linkedin.com/in/sheday/) or **ebrahim** at gmail.com
 <!--
 **braim/braim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
